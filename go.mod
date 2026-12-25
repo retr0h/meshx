@@ -7,7 +7,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/charmbracelet/x/ansi v0.12.0
+	github.com/charmbracelet/x/ansi v0.12.1
 	github.com/lmatte7/gomesh v0.2.1
 	github.com/lmittmann/tint v1.2.1
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
